@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Media Output
+*.mp4
+*.wav
+*.m4a
+!demo.mp4
+
+# Temp files
+temp_*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
