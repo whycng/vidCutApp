@@ -3,14 +3,30 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Media Output
+# Media sources (素材文件夹)
+audio/
+video/
+
+# Media outputs (成品 / 中间产物)
 *.mp4
 *.wav
 *.m4a
+*.flac
 !demo.mp4
-
-# Temp files
 temp_*
+
+# Old output dir (旧版输出位置)
+dist/
+
+# Build artifacts
+build/
+build_dir/
+
+# App settings (用户设置，随程序生成)
+settings.ini
+
+# Old standalone exe at repo root (新产物在 dist_dir/)
+/VidCut.exe
 
 # OS
 .DS_Store
